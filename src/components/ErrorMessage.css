@@ -1,0 +1,57 @@
+/* ===========================
+   Error Message
+   =========================== */
+
+.error-container {
+    background: #fff5f5;
+    border: 1px solid #fed7d7;
+    border-radius: 12px;
+    padding: 1.25rem;
+    text-align: center;
+    margin: 1rem 0;
+    box-shadow: 0 2px 8px rgba(229, 57, 53, 0.06);
+    animation: errorFadeIn 0.3s ease-out;
+}
+
+@keyframes errorFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.error-icon {
+    font-size: 1.6rem;
+    margin-bottom: 0.4rem;
+}
+
+.error-text {
+    color: #c62828;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 0.6rem;
+}
+
+.error-retry-btn {
+    padding: 0.45rem 1.1rem;
+    background: #fff;
+    color: #e53935;
+    border: 1.5px solid #ffcdd2;
+    border-radius: 8px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    font-family: var(--font);
+    cursor: pointer;
+    transition: all var(--transition);
+}
+
+.error-retry-btn:hover {
+    background: #ffebee;
+    border-color: #e53935;
+    transform: translateY(-1px);
+}

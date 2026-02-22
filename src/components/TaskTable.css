@@ -1,0 +1,156 @@
+/* ===========================
+   Task Table
+   =========================== */
+
+.task-table-wrapper {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+}
+
+.task-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.task-table thead tr {
+    background: linear-gradient(180deg, #f6f7fb 0%, #eeeff5 100%);
+}
+
+.task-table th {
+    padding: 0.8rem 1rem;
+    text-align: left;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 1.5px solid var(--border);
+}
+
+.th-id {
+    width: 50px;
+}
+
+.th-desc {
+    min-width: 150px;
+}
+
+.th-status {
+    width: 130px;
+}
+
+.th-date {
+    width: 170px;
+}
+
+.th-actions {
+    width: 100px;
+}
+
+.task-table td {
+    padding: 0.85rem 1rem;
+    font-size: 0.88rem;
+    color: var(--text-primary);
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: middle;
+    transition: background var(--transition);
+}
+
+.task-row:hover td {
+    background: var(--accent-light);
+}
+
+.task-row:last-child td {
+    border-bottom: none;
+}
+
+.td-id {
+    color: var(--text-muted);
+    font-weight: 600;
+    font-size: 0.82rem;
+}
+
+.td-title {
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.td-desc {
+    color: var(--text-secondary);
+    font-size: 0.82rem;
+    max-width: 250px;
+    line-height: 1.4;
+}
+
+.td-date {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    white-space: nowrap;
+}
+
+.th-user {
+    width: 140px;
+}
+
+.td-user {
+    font-weight: 500;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+}
+
+.td-actions {
+    white-space: nowrap;
+}
+
+.action-btn {
+    padding: 0.4rem 0.55rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--bg-card);
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all var(--transition);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 0.3rem;
+}
+
+.edit-btn:hover {
+    background: #e8eaf6;
+    border-color: var(--accent);
+    transform: translateY(-1px);
+    box-shadow: 0 2px 6px rgba(92, 107, 192, 0.15);
+}
+
+.delete-btn:hover {
+    background: #ffebee;
+    border-color: #e53935;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 6px rgba(229, 57, 53, 0.15);
+}
+
+/* Empty state */
+.task-table-empty {
+    text-align: center;
+    padding: 4rem 1rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow-sm);
+}
+
+.empty-icon {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 0.75rem;
+    opacity: 0.5;
+}
+
+.task-table-empty p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}

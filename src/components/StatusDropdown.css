@@ -1,0 +1,53 @@
+/* ===========================
+   Status Dropdown
+   =========================== */
+
+.status-dropdown {
+    padding: 0.3rem 0.65rem;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    font-family: var(--font);
+    cursor: pointer;
+    border: 1.5px solid transparent;
+    transition: all var(--transition);
+    letter-spacing: 0.2px;
+    appearance: none;
+    text-align: center;
+}
+
+.status-dropdown:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--accent-glow);
+}
+
+/* JSX uses: status-${value.toLowerCase().replace('_', '-')} */
+.status-todo {
+    background: #fff8e1;
+    color: #f57f17;
+    border-color: #ffe082;
+}
+
+.status-todo:hover {
+    background: #fff3c4;
+}
+
+.status-in-progress {
+    background: #e3f2fd;
+    color: #1565c0;
+    border-color: #90caf9;
+}
+
+.status-in-progress:hover {
+    background: #bbdefb;
+}
+
+.status-done {
+    background: #e8f5e9;
+    color: #2e7d32;
+    border-color: #a5d6a7;
+}
+
+.status-done:hover {
+    background: #c8e6c9;
+}
